@@ -54,7 +54,7 @@ function HomePage() {
 
           {/* Left */}
           <div className="w-full">
-            <img src="../../../public/images/hero.webp" alt="hero section" className="shadow-lg rounded-xl" />
+            <img src="/images/hero.webp" alt="hero section" className="shadow-lg rounded-xl" />
           </div>
         </div>
       </section>
