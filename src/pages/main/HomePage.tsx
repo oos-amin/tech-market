@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import HeroCard from "../../components/ui/HeroCard";
 import { HeroCardDatas } from "../../data/static/HeroCardDatas";
 import { Reveal } from "@awesome-reveal/react";
-import HeroCount from "../../components/ui/HeroCount";
+// import HeroCount from "../../components/ui/HeroCount";
 import SectionHeader from "../../components/ui/SectionHeader";
 import { FaArrowLeft } from "react-icons/fa";
 import useDiscountedProducts from "../../hooks/useDiscountedProducts";
@@ -45,9 +45,9 @@ function HomePage() {
 
               {/* Counts */}
               <dl className="flex items-center gap-x-10 mt-8 *:w-20">
-                <HeroCount title="مشتری راضی" count={5000} plus="+" />
-                <HeroCount title="کالای متنوع" count={850} plus="+" />
-                <HeroCount title="ساعته پشتیبانی" count={24} plus="" />
+                {/* <HeroCount title="مشتری راضی" count={5000} plus="+" /> */}
+                {/* <HeroCount title="کالای متنوع" count={850} plus="+" /> */}
+                {/* <HeroCount title="ساعته پشتیبانی" count={24} plus="" /> */}
               </dl>
             </Reveal>
           </div>
