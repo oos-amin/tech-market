@@ -12,7 +12,7 @@ type SearchResultProps = {
 function SearchResult({ error, products, onClose, loader }: SearchResultProps) {
   return (
     <div className=" absolute top-full mt-2 left-0 right-0 min-h-95 max-h-95 overflow-auto rounded-xl shadow-custom border border-gray-200 bg-white/96 backdrop-blur">
-      <span className="flex items-center justify-center text-zinc-800 font-vazirMedium text-lg">{loader}</span>
+      <span className="flex items-center justify-center h-screen text-zinc-800 font-vazirMedium text-lg">{loader}</span>
       <p className="flex items-center justify-center text-zinc-800 font-vazirMedium text-lg">{error}</p>
 
       <div className="flex flex-col gap-y-5 p-4">
