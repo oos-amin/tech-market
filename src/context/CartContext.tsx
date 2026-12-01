@@ -34,7 +34,7 @@ export function CartContextProvider({ children }: ChildrenProp) {
   useEffect(() => {
     const fetchProducts = async () => {
       try {
-        const response = await fetch(`http://localhost:8000/products`);
+        const response = await fetch(`https://tech-market-nrux.onrender.com/products`);
         const result = await response.json();
         setProducts(result);
       } catch (error) {

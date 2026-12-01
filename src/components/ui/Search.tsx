@@ -27,7 +27,9 @@ function Search() {
         setIsLoading(true);
         setError("");
 
-        const response = await fetch(`http://localhost:8000/products?q=${encodeURIComponent(query.trim())}&_limit=8`, { signal: controller.signal });
+        const response = await fetch(`https://tech-market-nrux.onrender.com/products?q=${encodeURIComponent(query.trim())}&_limit=8`, {
+          signal: controller.signal,
+        });
 
         if (!response.ok) {
           throw new Error("خطا در دریافت محصولات");
