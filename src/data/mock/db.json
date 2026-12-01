@@ -1,0 +1,608 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "slug": "lenovo-intel-12th-gen-laptop",
+      "brand": "lenovo",
+      "title": "لپ‌تاپ لنوو (LENOVO) پردازنده اینتل نسل دوازدهم",
+      "rating": {
+        "rate": 4.5,
+        "count": 120
+      },
+      "images": [
+        "https://dkstatics-public.digikala.com/digikala-products/7d13e2768d127c5eb73b05cd130d141d22196941_1736230879.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90"
+      ],
+      "price": 100000000,
+      "discount": 0,
+      "soldCount": 3000,
+      "stock": 6,
+      "category": "laptop",
+      "description": "این لپ‌تاپ لنوو با پردازنده اینتل از نسل دوازدهم، گزینه‌ای برای کاربرانی است که به‌دنبال یک دستگاه چندمنظوره برای استفاده‌های روزمره و امور کاری و تحصیلی هستند. پردازنده‌های نسل دوازدهم اینتل در خانواده‌های مختلفی عرضه شده‌اند؛ بنابراین برای ارزیابی دقیق توان پردازشی این مدل، لازم است شماره و مدل کامل پردازنده، مقدار رم، نوع حافظه و مشخصات نمایشگر نیز بررسی شود. پیش از خرید، بهتر است این جزئیات را با نیاز خود به اجرای نرم‌افزارها و حجم کاری موردنظر تطبیق دهید.",
+      "specifications": [
+        {
+          "key": "برند",
+          "value": "لنوو"
+        },
+        {
+          "key": "نوع محصول",
+          "value": "لپ‌تاپ"
+        },
+        {
+          "key": "سازنده پردازنده",
+          "value": "اینتل"
+        },
+        {
+          "key": "نسل پردازنده",
+          "value": "نسل دوازدهم"
+        }
+      ],
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "updatedAt": "2026-10-01T09:00:00.000Z",
+      "searchKeywords": "لپ تاپ لپ‌تاپ لپتاپ laptop"
+    },
+    {
+      "id": 2,
+      "slug": "samsung-galaxy-s25-fe-256gb",
+      "brand": "samsung",
+      "title": "گوشی موبایل سامسونگ مدل Galaxy S25 FE دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت",
+      "rating": {
+        "rate": 4.8,
+        "count": 3560
+      },
+      "images": [
+        "https://dkstatics-public.digikala.com/digikala-products/55582a9ac4add1b88050b458e7d490564b3ac4b6_1759667022.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90"
+      ],
+      "price": 200000000,
+      "discount": 30,
+      "soldCount": 1677,
+      "stock": 11,
+      "category": "mobile",
+      "description": "گوشی Samsung Galaxy S25 FE با پشتیبانی از دو سیم‌کارت، حافظه داخلی ۲۵۶ گیگابایت و رم ۸ گیگابایت معرفی شده است. ترکیب حافظه داخلی و رم این مدل، فضای مناسبی برای نگهداری برنامه‌ها، تصاویر و فایل‌های شخصی فراهم می‌کند و امکان استفاده هم‌زمان از دو سیم‌کارت را در اختیار کاربر می‌گذارد. اگر قصد انتخاب این گوشی را دارید، ظرفیت حافظه، نیازتان به دو سیم‌کارت و سایر مشخصات فنی درج‌شده در اطلاعات رسمی دستگاه را با اولویت‌های خود مقایسه کنید.",
+      "specifications": [
+        {
+          "key": "برند",
+          "value": "سامسونگ"
+        },
+        {
+          "key": "مدل",
+          "value": "Galaxy S25 FE"
+        },
+        {
+          "key": "نوع محصول",
+          "value": "گوشی موبایل"
+        },
+        {
+          "key": "تعداد سیم‌کارت",
+          "value": "دو سیم‌کارت"
+        },
+        {
+          "key": "حافظه داخلی",
+          "value": "۲۵۶ گیگابایت"
+        },
+        {
+          "key": "حافظه RAM",
+          "value": "۸ گیگابایت"
+        }
+      ],
+      "createdAt": "2026-10-03T09:00:00.000Z",
+      "updatedAt": "2026-10-03T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "slug": "riolink-rv-25-anc-headphones",
+      "brand": "riolink",
+      "title": "هدفون ریولینک مدل RV-25 ANC",
+      "rating": {
+        "rate": 4.2,
+        "count": 608
+      },
+      "images": [
+        "https://dkstatics-public.digikala.com/digikala-products/51e0dd9d1103e6c1a6fae595119bc9faf18bbdf5_1780840525.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90"
+      ],
+      "price": 37000000,
+      "discount": 89,
+      "soldCount": 2500,
+      "stock": 44,
+      "category": "headphone",
+      "description": "هدفون Riolink مدل RV-25 ANC محصولی از دسته تجهیزات صوتی است که قابلیت حذف نویز فعال (ANC) در نام آن ذکر شده است. فناوری ANC با هدف کاهش بخشی از صداهای مزاحم محیط طراحی می‌شود و می‌تواند هنگام گوش‌دادن به محتوای صوتی در محیط‌های شلوغ کاربرد داشته باشد. برای انتخاب دقیق‌تر، بهتر است پیش از خرید جزئیاتی مانند نوع اتصال، عمر باتری، درگاه شارژ، وزن و امکانات کنترلی این مدل را از مشخصات رسمی یا اطلاعات فروشنده بررسی کنید؛ این موارد در داده‌های فعلی محصول مشخص نشده‌اند.",
+      "specifications": [
+        {
+          "key": "برند",
+          "value": "ریولینک"
+        },
+        {
+          "key": "مدل",
+          "value": "RV-25 ANC"
+        },
+        {
+          "key": "نوع محصول",
+          "value": "هدفون"
+        },
+        {
+          "key": "قابلیت حذف نویز",
+          "value": "ANC (حذف نویز فعال)"
+        }
+      ],
+      "createdAt": "2026-10-05T09:00:00.000Z",
+      "updatedAt": "2026-10-05T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "slug": "razer-deathadder-essential-mouse",
+      "brand": "razer",
+      "title": "ماوس مخصوص بازی ریزر مدل DeathAdder Essential، دارای 5 کلید، دقت 6400 DPI، حسگر اپتیکال، حداکثر شتاب 30 G، وزن 96 گرم",
+      "rating": {
+        "rate": 4.6,
+        "count": 1016
+      },
+      "images": [
+        "https://dkstatics-public.digikala.com/digikala-products/b5481291d91f6e0a170e1b91de6a39adf063638a_1754247217.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90"
+      ],
+      "price": 8700000,
+      "discount": 0,
+      "soldCount": 1000,
+      "stock": 0,
+      "category": "mouse",
+      "description": "ماوس Razer DeathAdder Essential یک ماوس مخصوص بازی با حسگر اپتیکال و دقت ۶۴۰۰ DPI است. این مدل به ۵ کلید مجهز شده و حداکثر شتاب اعلام‌شده برای آن ۳۰G است؛ وزن ۹۶ گرمی نیز از مشخصات درج‌شده این محصول به‌شمار می‌رود. این اطلاعات به کاربر کمک می‌کند تا پیش از انتخاب، تعداد کلیدها، دقت حسگر و وزن ماوس را با سبک استفاده و بازی‌های موردنظر خود مقایسه کند.",
+      "specifications": [
+        {
+          "key": "برند",
+          "value": "Razer"
+        },
+        {
+          "key": "مدل",
+          "value": "DeathAdder Essential"
+        },
+        {
+          "key": "نوع محصول",
+          "value": "ماوس مخصوص بازی"
+        },
+        {
+          "key": "تعداد کلید",
+          "value": "۵ عدد"
+        },
+        {
+          "key": "نوع حسگر",
+          "value": "اپتیکال"
+        },
+        {
+          "key": "دقت حسگر",
+          "value": "۶۴۰۰ DPI"
+        },
+        {
+          "key": "حداکثر شتاب",
+          "value": "۳۰G"
+        },
+        {
+          "key": "وزن",
+          "value": "۹۶ گرم"
+        }
+      ],
+      "createdAt": "2026-10-07T09:00:00.000Z",
+      "updatedAt": "2026-10-07T09:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "slug": "apple-iphone-16-pro-max-1tb-zaa",
+      "brand": "apple",
+      "title": "گوشی موبایل اپل مدل iPhone 16 Pro Max ZAA دو سیم کارت ظرفیت 1 ترابایت و رم 8 گیگابایت",
+      "rating": {
+        "rate": 3.8,
+        "count": 560
+      },
+      "images": [
+        "https://dkstatics-public.digikala.com/digikala-products/b3489929bb8db46dd7d34b1a7af12f99a302d271_1736598672.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90"
+      ],
+      "price": 450000000,
+      "discount": 2,
+      "soldCount": 37,
+      "stock": 15,
+      "category": "mobile",
+      "description": "iPhone 16 Pro Max نسخه ZAA با حافظه داخلی ۱ ترابایت و رم ۸ گیگابایت، گزینه‌ای با فضای ذخیره‌سازی بالا برای نگهداری حجم زیادی از برنامه‌ها، عکس‌ها و ویدئوهاست. این مدل از دو سیم‌کارت پشتیبانی می‌کند و برای کاربرانی که به استفاده از دو خط تلفن یا فضای ذخیره‌سازی گسترده نیاز دارند، قابل بررسی است. کد منطقه‌ای ZAA نیز در عنوان محصول درج شده است؛ بهتر است پیش از خرید، سازگاری نسخه عرضه‌شده و شرایط گارانتی را بررسی کنید.",
+      "specifications": [
+        {
+          "key": "برند",
+          "value": "اپل"
+        },
+        {
+          "key": "مدل",
+          "value": "iPhone 16 Pro Max"
+        },
+        {
+          "key": "کد منطقه",
+          "value": "ZAA"
+        },
+        {
+          "key": "نوع محصول",
+          "value": "گوشی موبایل"
+        },
+        {
+          "key": "تعداد سیم‌کارت",
+          "value": "دو سیم‌کارت"
+        },
+        {
+          "key": "حافظه داخلی",
+          "value": "۱ ترابایت"
+        },
+        {
+          "key": "حافظه RAM",
+          "value": "۸ گیگابایت"
+        }
+      ],
+      "createdAt": "2026-10-09T09:00:00.000Z",
+      "updatedAt": "2026-10-09T09:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "slug": "asus-rog-strix-g16-g615jmr",
+      "brand": "asus",
+      "title": "لپ‌تاپ گیمینگ ایسوس مدل ROG Strix G16 G615JMR، پردازنده Core i7-14650HX، گرافیک GeForce RTX 5060 با حافظه اختصاصی 8GB GDDR7، رم 16GB DDR5 با فرکانس 5600 مگاهرتز، حافظه 1TB SSD، نمایشگر 16 اینچی WUXGA با نرخ نوسازی 165 هرتز، پنل IPS، سیستم عامل Windows 11",
+      "rating": {
+        "rate": 4.5,
+        "count": 15
+      },
+      "images": [
+        "https://dkstatics-public.digikala.com/digikala-products/b313762b838a7293cf506b0ffab668c175d1e43f_1786538649.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90"
+      ],
+      "price": 471000000,
+      "discount": 0,
+      "soldCount": 55,
+      "stock": 5,
+      "category": "laptop",
+      "description": "لپ‌تاپ گیمینگ ASUS ROG Strix G16 مدل G615JMR با پردازنده Intel Core i7-14650HX و کارت گرافیک GeForce RTX 5060 با حافظه اختصاصی ۸ گیگابایت GDDR7 عرضه شده است. این دستگاه از ۱۶ گیگابایت رم DDR5 با فرکانس ۵۶۰۰ مگاهرتز و حافظه ۱ ترابایت SSD بهره می‌برد. نمایشگر ۱۶ اینچی WUXGA با پنل IPS و نرخ نوسازی ۱۶۵ هرتز نیز از مشخصات اعلام‌شده آن است. وجود Windows 11 در مشخصات محصول ذکر شده و ترکیب سخت‌افزاری آن برای بررسی نیازهای بازی و کارهای گرافیکی قابل توجه است؛ عملکرد نهایی به نرم‌افزار و تنظیمات مورد استفاده نیز بستگی دارد.",
+      "specifications": [
+        {
+          "key": "برند",
+          "value": "ایسوس"
+        },
+        {
+          "key": "سری",
+          "value": "ROG Strix"
+        },
+        {
+          "key": "مدل",
+          "value": "G16 G615JMR"
+        },
+        {
+          "key": "نوع محصول",
+          "value": "لپ‌تاپ گیمینگ"
+        },
+        {
+          "key": "پردازنده",
+          "value": "Intel Core i7-14650HX"
+        },
+        {
+          "key": "مدل کارت گرافیک",
+          "value": "GeForce RTX 5060"
+        },
+        {
+          "key": "حافظه اختصاصی گرافیک",
+          "value": "۸ گیگابایت GDDR7"
+        },
+        {
+          "key": "حافظه RAM",
+          "value": "۱۶ گیگابایت DDR5"
+        },
+        {
+          "key": "فرکانس RAM",
+          "value": "۵۶۰۰ مگاهرتز"
+        },
+        {
+          "key": "حافظه ذخیره‌سازی",
+          "value": "۱ ترابایت SSD"
+        },
+        {
+          "key": "اندازه نمایشگر",
+          "value": "۱۶ اینچ"
+        },
+        {
+          "key": "وضوح/استاندارد نمایشگر",
+          "value": "WUXGA"
+        },
+        {
+          "key": "نوع پنل",
+          "value": "IPS"
+        },
+        {
+          "key": "نرخ نوسازی",
+          "value": "۱۶۵ هرتز"
+        },
+        {
+          "key": "سیستم‌عامل",
+          "value": "Windows 11"
+        }
+      ],
+      "createdAt": "2026-10-11T09:00:00.000Z",
+      "updatedAt": "2026-10-11T09:00:00.000Z",
+      "searchKeywords": "لپ تاپ لپ‌تاپ لپتاپ laptop"
+    },
+    {
+      "id": 7,
+      "slug": "xiaomi-poco-f6-512gb",
+      "brand": "xiaomi",
+      "title": "گوشی موبایل شیائومی مدل Poco F6 دو سیم کارت ظرفیت 512 گیگابایت و رم 12 گیگابایت",
+      "rating": {
+        "rate": 4.5,
+        "count": 32
+      },
+      "images": [
+        "https://dkstatics-public.digikala.com/digikala-products/9090d54ecf87bad968cc876344d0de8232038742_1790776719.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90"
+      ],
+      "price": 149481000,
+      "discount": 3,
+      "soldCount": 999,
+      "stock": 3,
+      "category": "mobile",
+      "description": "گوشی Xiaomi Poco F6 با حافظه داخلی ۵۱۲ گیگابایت و رم ۱۲ گیگابایت در این محصول معرفی شده است. ظرفیت بالای حافظه داخلی فضای زیادی برای ذخیره برنامه‌ها و فایل‌ها فراهم می‌کند و رم ۱۲ گیگابایتی نیز یکی از مشخصات مهم دستگاه برای اجرای هم‌زمان برنامه‌هاست. این مدل از دو سیم‌کارت پشتیبانی می‌کند. برای تصمیم‌گیری نهایی، بهتر است سایر جزئیات مانند نمایشگر، پردازنده، دوربین و باتری را نیز در مشخصات رسمی همین نسخه بررسی کنید.",
+      "specifications": [
+        {
+          "key": "برند",
+          "value": "شیائومی"
+        },
+        {
+          "key": "سری",
+          "value": "Poco"
+        },
+        {
+          "key": "مدل",
+          "value": "Poco F6"
+        },
+        {
+          "key": "نوع محصول",
+          "value": "گوشی موبایل"
+        },
+        {
+          "key": "تعداد سیم‌کارت",
+          "value": "دو سیم‌کارت"
+        },
+        {
+          "key": "حافظه داخلی",
+          "value": "۵۱۲ گیگابایت"
+        },
+        {
+          "key": "حافظه RAM",
+          "value": "۱۲ گیگابایت"
+        }
+      ],
+      "createdAt": "2026-10-13T09:00:00.000Z",
+      "updatedAt": "2026-10-13T09:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "slug": "microsoft-xbox-series-s-512gb",
+      "brand": "microsoft",
+      "title": "کنسول بازی مایکروسافت مدل Xbox Series S ظرفیت 512 گیگابایت",
+      "rating": {
+        "rate": 4.4,
+        "count": 1047
+      },
+      "images": [
+        "https://dkstatics-public.digikala.com/digikala-products/ec7bee41c0bba7343c029310b2384f187639fd7e_1786296553.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90"
+      ],
+      "price": 119000000,
+      "discount": 0,
+      "soldCount": 234,
+      "stock": 4,
+      "category": "console",
+      "description": "کنسول بازی Microsoft Xbox Series S با ظرفیت ذخیره‌سازی ۵۱۲ گیگابایت، یکی از گزینه‌های خانواده Xbox برای تجربه بازی‌های ویدئویی است. ظرفیت حافظه دستگاه در انتخاب و نگهداری بازی‌ها اهمیت دارد؛ به‌ویژه اگر قصد نصب هم‌زمان چند بازی حجیم را داشته باشید. این محصول با برند مایکروسافت و مدل Xbox Series S ثبت شده است. پیش از خرید، نسخه دقیق دستگاه و محتویات جعبه را با اطلاعات فروشنده تطبیق دهید.",
+      "specifications": [
+        {
+          "key": "برند",
+          "value": "مایکروسافت"
+        },
+        {
+          "key": "مدل",
+          "value": "Xbox Series S"
+        },
+        {
+          "key": "نوع محصول",
+          "value": "کنسول بازی"
+        },
+        {
+          "key": "ظرفیت ذخیره‌سازی",
+          "value": "۵۱۲ گیگابایت"
+        }
+      ],
+      "createdAt": "2026-10-15T09:00:00.000Z",
+      "updatedAt": "2026-10-15T09:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "slug": "corsair-vengeance-rgb-ddr4-8gb",
+      "brand": "corsair",
+      "title": "رم دسکتاپ DDR4 8 گیگابایت کورسیر مدل VENGEANCE RGB با فرکانس 3200 مگاهرتز، تایمینگ CL16 و هیت‌سینک",
+      "rating": {
+        "rate": 4.7,
+        "count": 81
+      },
+      "images": [
+        "https://dkstatics-public.digikala.com/digikala-products/90ce3a03cc97f8e8ec3279a2ca0564982121f87d_1650972816.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90"
+      ],
+      "price": 21000000,
+      "discount": 1,
+      "soldCount": 888,
+      "stock": 0,
+      "category": "computer accessories",
+      "description": "رم دسکتاپ Corsair VENGEANCE RGB با ظرفیت ۸ گیگابایت از نوع DDR4 و فرکانس ۳۲۰۰ مگاهرتز است. این ماژول با تایمینگ CL16 و هیت‌سینک معرفی شده و برای ارتقا یا تکمیل حافظه سیستم‌های دسکتاپی که از حافظه DDR4 پشتیبانی می‌کنند قابل بررسی است. پیش از تهیه، حتماً سازگاری نوع رم، فرکانس و ظرفیت ماژول را با مادربرد و پردازنده سیستم خود بررسی کنید.",
+      "specifications": [
+        {
+          "key": "برند",
+          "value": "Corsair"
+        },
+        {
+          "key": "سری",
+          "value": "VENGEANCE RGB"
+        },
+        {
+          "key": "نوع محصول",
+          "value": "رم دسکتاپ"
+        },
+        {
+          "key": "ظرفیت",
+          "value": "۸ گیگابایت"
+        },
+        {
+          "key": "نسل حافظه",
+          "value": "DDR4"
+        },
+        {
+          "key": "فرکانس",
+          "value": "۳۲۰۰ مگاهرتز"
+        },
+        {
+          "key": "تأخیر (CAS Latency)",
+          "value": "CL16"
+        },
+        {
+          "key": "هیت‌سینک",
+          "value": "دارد"
+        },
+        {
+          "key": "نورپردازی",
+          "value": "RGB"
+        }
+      ],
+      "createdAt": "2026-10-17T09:00:00.000Z",
+      "updatedAt": "2026-10-17T09:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "slug": "nothing-phone-4b-256gb",
+      "brand": "nothing",
+      "title": "گوشی موبایل ناتینگ مدل Phone 4b دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت",
+      "rating": {
+        "rate": 4.9,
+        "count": 664
+      },
+      "images": [
+        "https://dkstatics-public.digikala.com/digikala-products/93ae09e0ef482b5930d981f3a76c7d8625d560c1_1784122694.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvPrI5D68prSplLm6QEOkz75xBPzNJFyAJ2v_CdksGww&s=10",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAzeuPGx-6yEZy5tcgu8UAD6Jt4cE__Ay5XpA7OkjU8A&s=10"
+      ],
+      "price": 18000000,
+      "discount": 3,
+      "soldCount": 888,
+      "stock": 66,
+      "category": "mobile",
+      "description": "گوشی موبایل Nothing Phone 4b با پشتیبانی از دو سیم‌کارت، حافظه داخلی ۲۵۶ گیگابایت و رم ۸ گیگابایت در فهرست محصولات قرار گرفته است. این ترکیب حافظه برای نگهداری برنامه‌ها و فایل‌های روزمره فضای مشخصی در اختیار کاربر می‌گذارد و امکان استفاده از دو سیم‌کارت را نیز فراهم می‌کند. از آنجا که در اطلاعات اولیه فقط مدل و ظرفیت حافظه درج شده، برای بررسی دقیق‌تر این گوشی باید مشخصاتی مانند پردازنده، دوربین، نمایشگر و ظرفیت باتری از منبع معتبر محصول تکمیل شوند.",
+      "specifications": [
+        {
+          "key": "برند",
+          "value": "Nothing"
+        },
+        {
+          "key": "مدل",
+          "value": "Phone 4b"
+        },
+        {
+          "key": "نوع محصول",
+          "value": "گوشی موبایل"
+        },
+        {
+          "key": "تعداد سیم‌کارت",
+          "value": "دو سیم‌کارت"
+        },
+        {
+          "key": "حافظه داخلی",
+          "value": "۲۵۶ گیگابایت"
+        },
+        {
+          "key": "حافظه RAM",
+          "value": "۸ گیگابایت"
+        }
+      ],
+      "createdAt": "2026-10-19T09:00:00.000Z",
+      "updatedAt": "2026-10-19T09:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "slug": "green-nature",
+      "brand": "green nature",
+      "title": "گوشی موبایل ناتینگ مدل Phone 4b دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت",
+      "rating": {
+        "rate": 4.9,
+        "count": 164
+      },
+      "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvPrI5D68prSplLm6QEOkz75xBPzNJFyAJ2v_CdksGww&s=10"],
+      "price": 11000000,
+      "discount": 3,
+      "soldCount": 28,
+      "stock": 11,
+      "category": "mobile",
+      "description": "گوشی موبایل Nothing Phone 4b با پشتیبانی از دو سیم‌کارت، حافظه داخلی ۲۵۶ گیگابایت و رم ۸ گیگابایت در فهرست محصولات قرار گرفته است. این ترکیب حافظه برای نگهداری برنامه‌ها و فایل‌های روزمره فضای مشخصی در اختیار کاربر می‌گذارد و امکان استفاده از دو سیم‌کارت را نیز فراهم می‌کند. از آنجا که در اطلاعات اولیه فقط مدل و ظرفیت حافظه درج شده، برای بررسی دقیق‌تر این گوشی باید مشخصاتی مانند پردازنده، دوربین، نمایشگر و ظرفیت باتری از منبع معتبر محصول تکمیل شوند.",
+      "specifications": [
+        {
+          "key": "برند",
+          "value": "nature"
+        },
+        {
+          "key": "مدل",
+          "value": "Phone 4b"
+        },
+        {
+          "key": "نوع محصول",
+          "value": "گوشی موبایل"
+        },
+        {
+          "key": "تعداد سیم‌کارت",
+          "value": "دو سیم‌کارت"
+        },
+        {
+          "key": "حافظه داخلی",
+          "value": "۲۵۶ گیگابایت"
+        },
+        {
+          "key": "حافظه RAM",
+          "value": "۸ گیگابایت"
+        }
+      ],
+      "createdAt": "2026-10-19T09:00:00.000Z",
+      "updatedAt": "2026-10-19T09:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "slug": "desk-with-laptop",
+      "brand": "desk laptop",
+      "title": "گوشی موبایل ناتینگ مدل Phone 4b دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت",
+      "rating": {
+        "rate": 4.9,
+        "count": 224
+      },
+      "images": ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAzeuPGx-6yEZy5tcgu8UAD6Jt4cE__Ay5XpA7OkjU8A&s=10"],
+      "price": 21000000,
+      "discount": 1,
+      "soldCount": 888,
+      "stock": 3,
+      "category": "mobile",
+      "description": "گوشی موبایل Nothing Phone 4b با پشتیبانی از دو سیم‌کارت، حافظه داخلی ۲۵۶ گیگابایت و رم ۸ گیگابایت در فهرست محصولات قرار گرفته است. این ترکیب حافظه برای نگهداری برنامه‌ها و فایل‌های روزمره فضای مشخصی در اختیار کاربر می‌گذارد و امکان استفاده از دو سیم‌کارت را نیز فراهم می‌کند. از آنجا که در اطلاعات اولیه فقط مدل و ظرفیت حافظه درج شده، برای بررسی دقیق‌تر این گوشی باید مشخصاتی مانند پردازنده، دوربین، نمایشگر و ظرفیت باتری از منبع معتبر محصول تکمیل شوند.",
+      "specifications": [
+        {
+          "key": "برند",
+          "value": "Nothing"
+        },
+        {
+          "key": "مدل",
+          "value": "Phone 4b"
+        },
+        {
+          "key": "نوع محصول",
+          "value": "گوشی موبایل"
+        },
+        {
+          "key": "تعداد سیم‌کارت",
+          "value": "دو سیم‌کارت"
+        },
+        {
+          "key": "حافظه داخلی",
+          "value": "۲۵۶ گیگابایت"
+        },
+        {
+          "key": "حافظه RAM",
+          "value": "۸ گیگابایت"
+        }
+      ],
+      "createdAt": "2026-10-19T09:00:00.000Z",
+      "updatedAt": "2026-10-19T09:00:00.000Z"
+    }
+  ]
+}

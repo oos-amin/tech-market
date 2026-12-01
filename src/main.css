@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+html {
+  overflow-anchor: none;
+}
+
+@font-face {
+  font-family: "VazirRegular";
+  src: url("../public/fonts/Vazirmatn-Regular.ttf") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "VazirMedium";
+  src: url("../public/fonts/Vazirmatn-Medium.ttf") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "VazirBold";
+  src: url("../public/fonts/Vazirmatn-Bold.ttf") format("woff2");
+  font-display: swap;
+}
+
+@theme {
+  --breakpoint-xs: 365px;
+
+  --font-vazirRegular: "VazirRegular", sans-serif;
+  --font-vazirMedium: "VazirMedium", sans-serif;
+  --font-vazirBold: "VazirBold", sans-serif;
+
+  --shadow-custom: 0 1px 2px #23272d0a, 0 4px 12px #23272d0f;
+}
+
+@layer base {
+  body {
+    font-family: "VazirRegular";
+    font-feature-settings: "ss01";
+    background-color: #fafafa;
+  }
+}
+
+@utility container {
+  margin-inline: auto;
+  padding-inline: 1rem;
+  max-width: 1200px;
+}

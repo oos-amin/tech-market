@@ -1,0 +1,12 @@
+import { ImInfo } from "react-icons/im";
+
+function TopBar() {
+  return (
+    <div className="flex items-center justify-center py-2 text-sm text-gray-200 p gap-x-2 bg-zinc-800">
+      <ImInfo />
+      <p>نسخه نمایشی: این نسخه روی GitHub Pages میزبانی می‌شود و بک‌اند ندارد. سبد خرید و علاقه‌مندی‌ها در مرورگر شما ذخیره می‌شوند.</p>
+    </div>
+  );
+}
+
+export default TopBar;
