@@ -5,7 +5,7 @@ function useDiscountedProducts() {
   return useQuery({
     queryKey: ["discountedProducts"],
     queryFn: async (): Promise<ProductsItem[]> => {
-      const response = await fetch("http://localhost:8000/products?_sort=discount&_order=desc&_limit=8");
+      const response = await fetch("https://tech-market-nrux.onrender.com/products?_sort=discount&_order=desc&_limit=8");
 
       if (!response.ok) {
         throw new Error("خطا در دریافت محصولات تخفیف دار");

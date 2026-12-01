@@ -5,7 +5,7 @@ function useProduct() {
   return useQuery({
     queryKey: ["prdocuts"],
     queryFn: async (): Promise<ProductsItem[]> => {
-      const response = await fetch("http://localhost:8000/products");
+      const response = await fetch("https://tech-market-nrux.onrender.com/products");
 
       if (!response.ok) {
         throw new Error("خطا در دریافت محصولات ");

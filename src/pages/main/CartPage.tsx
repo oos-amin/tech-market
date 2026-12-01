@@ -19,7 +19,7 @@ function CartPage() {
     queries: cartItems.map((item) => ({
       queryKey: ["product", item.id],
       queryFn: async () => {
-        const response = await fetch(`http://localhost:8000/products/${item.id}`);
+        const response = await fetch(`https://tech-market-nrux.onrender.com/products/${item.id}`);
 
         if (!response.ok) {
           throw new Error("خطا در دریافت اطلاعات محصول");
